@@ -1,0 +1,4 @@
+[submodule "android"]
+	path = android
+	url = git@github.com:onflow/FRW-Android.git
+	branch = svg_test
